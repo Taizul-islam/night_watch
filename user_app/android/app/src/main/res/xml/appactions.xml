@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<app-actions>
+    <!-- Fire Alert Shortcut -->
+    <action intentName="actions.intent.OPEN_APP_FEATURE">
+        <fulfillment urlTemplate="nightwatch://fire_alert">
+            <parameter-mapping intentParameter="feature" urlParameter="fire_alert"/>
+        </fulfillment>
+    </action>
+
+    <!-- Medical Emergency Shortcut -->
+    <action intentName="actions.intent.OPEN_APP_FEATURE">
+        <fulfillment urlTemplate="nightwatch://medical_emergency">
+            <parameter-mapping intentParameter="feature" urlParameter="medical_emergency"/>
+        </fulfillment>
+    </action>
+
+    <!-- Suspicious Person Shortcut -->
+    <action intentName="actions.intent.OPEN_APP_FEATURE">
+        <fulfillment urlTemplate="nightwatch://suspicious_person">
+            <parameter-mapping intentParameter="feature" urlParameter="suspicious_person"/>
+        </fulfillment>
+    </action>
+
+    <!-- Suspicious Vehicle Shortcut -->
+    <action intentName="actions.intent.OPEN_APP_FEATURE">
+        <fulfillment urlTemplate="nightwatch://suspicious_vehicle">
+            <parameter-mapping intentParameter="feature" urlParameter="suspicious_vehicle"/>
+        </fulfillment>
+    </action>
+</app-actions>

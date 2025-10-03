@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fire_alert_short">Fire Alert</string>
+    <string name="fire_alert_long">Trigger Fire Alert</string>
+
+    <string name="medical_emergency_short">Medical Emergency</string>
+    <string name="medical_emergency_long">Trigger Medical Emergency</string>
+
+    <string name="suspicious_person_short">Suspicious Person</string>
+    <string name="suspicious_person_long">Report Suspicious Person</string>
+
+    <string name="suspicious_vehicle_short">Suspicious Vehicle</string>
+    <string name="suspicious_vehicle_long">Report Suspicious Vehicle</string>
+</resources>

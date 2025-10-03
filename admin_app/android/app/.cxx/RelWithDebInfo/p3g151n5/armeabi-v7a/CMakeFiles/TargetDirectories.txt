@@ -1,0 +1,2 @@
+/Users/miurin/Desktop/nightwatchadmin/android/app/.cxx/RelWithDebInfo/p3g151n5/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/miurin/Desktop/nightwatchadmin/android/app/.cxx/RelWithDebInfo/p3g151n5/armeabi-v7a/CMakeFiles/edit_cache.dir

@@ -1,0 +1,184 @@
+{
+  "project_info": {
+    "project_number": "175126251855",
+    "project_id": "night-watch-app-1d9bd",
+    "storage_bucket": "night-watch-app-1d9bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175126251855:android:6584d8755d72a957ba5d3a",
+        "android_client_info": {
+          "package_name": "com.nightwatch.nightwatch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175126251855-03jms3mp0r8a43f977l39k76sdp27hkf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "6caea04cbefadf8ead58bc8d5b00f9fbbcdb4f23"
+          }
+        },
+        {
+          "client_id": "175126251855-4hevp4be1tfqqnupt3g2hp6uf5d8ao4m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "cd5985d31e33fe8cdd9ff6ac89067b57d8a34d16"
+          }
+        },
+        {
+          "client_id": "175126251855-52efpsc8ad5s06cb2gkbjavo3av9ihgu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "868bb1b605892a6e39260065819f2b6d91f9b5be"
+          }
+        },
+        {
+          "client_id": "175126251855-nk4idi10ng1n4jo277qig933r77p2u8n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "83316de9070139e6d2f0991116220612e9c3aef5"
+          }
+        },
+        {
+          "client_id": "175126251855-nmmg6kcekgnis4qmoeun0vfik9qs0rvn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "f1efbc35b54cf2affad76176405d381972d44bb4"
+          }
+        },
+        {
+          "client_id": "175126251855-p0e6jd2heep3k10d2mof9pascdpgeos4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "cf97f6379257a083ce0816752dd9a922e7220115"
+          }
+        },
+        {
+          "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCodpTnR8VJMsXpkGJFKHhn-QOcQcyaZQ"
+        },
+        {
+          "current_key": "AIzaSyDSYsGvo4InEV3r6_ZiCtOXkHRy094dLmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175126251855-0jjsdagdmf4jrkudnqt8nr6sun3pcj4b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "175126251855-e4nq9qfj1mm8nvp9v1v2gv165m1j385l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nightwatch.user"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175126251855:android:332526ead2664edcba5d3a",
+        "android_client_info": {
+          "package_name": "com.nightwatch.nightwatchadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175126251855-5kf19u6423j8q1dlamate3tku5uaj8jo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "cd5985d31e33fe8cdd9ff6ac89067b57d8a34d16"
+          }
+        },
+        {
+          "client_id": "175126251855-de5316tdli9uubgb97kr7q5dud22c6mk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "6caea04cbefadf8ead58bc8d5b00f9fbbcdb4f23"
+          }
+        },
+        {
+          "client_id": "175126251855-n3pj6kd1bs3rbtth278pq0m9m3gr85p6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "cf97f6379257a083ce0816752dd9a922e7220115"
+          }
+        },
+        {
+          "client_id": "175126251855-r83u740ttbrj9emnfdehfktfal5a67b8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "83316de9070139e6d2f0991116220612e9c3aef5"
+          }
+        },
+        {
+          "client_id": "175126251855-riodkats5t9clkhohgltt21i14ilcb43.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "868bb1b605892a6e39260065819f2b6d91f9b5be"
+          }
+        },
+        {
+          "client_id": "175126251855-sihfmrtqbnbs092o5h7rdv5t8kjn4s6n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "f1efbc35b54cf2affad76176405d381972d44bb4"
+          }
+        },
+        {
+          "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCodpTnR8VJMsXpkGJFKHhn-QOcQcyaZQ"
+        },
+        {
+          "current_key": "AIzaSyDSYsGvo4InEV3r6_ZiCtOXkHRy094dLmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175126251855-0jjsdagdmf4jrkudnqt8nr6sun3pcj4b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "175126251855-e4nq9qfj1mm8nvp9v1v2gv165m1j385l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nightwatch.user"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "175126251855",
+    "project_id": "night-watch-app-1d9bd",
+    "storage_bucket": "night-watch-app-1d9bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175126251855:android:6584d8755d72a957ba5d3a",
+        "android_client_info": {
+          "package_name": "com.nightwatch.nightwatch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175126251855-03jms3mp0r8a43f977l39k76sdp27hkf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatch",
+            "certificate_hash": "6caea04cbefadf8ead58bc8d5b00f9fbbcdb4f23"
+          }
+        },
+        {
+          "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCodpTnR8VJMsXpkGJFKHhn-QOcQcyaZQ"
+        },
+        {
+          "current_key": "AIzaSyDSYsGvo4InEV3r6_ZiCtOXkHRy094dLmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175126251855:android:332526ead2664edcba5d3a",
+        "android_client_info": {
+          "package_name": "com.nightwatch.nightwatchadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175126251855-de5316tdli9uubgb97kr7q5dud22c6mk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nightwatch.nightwatchadmin",
+            "certificate_hash": "6caea04cbefadf8ead58bc8d5b00f9fbbcdb4f23"
+          }
+        },
+        {
+          "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCodpTnR8VJMsXpkGJFKHhn-QOcQcyaZQ"
+        },
+        {
+          "current_key": "AIzaSyDSYsGvo4InEV3r6_ZiCtOXkHRy094dLmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175126251855-g9ga17eppbf67o68ukhked2a635q6p5m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

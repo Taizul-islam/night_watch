@@ -1,0 +1,2 @@
+/Users/miurin/Desktop/nightwatchadmin/android/app/.cxx/Debug/6w4150b5/x86/CMakeFiles/edit_cache.dir
+/Users/miurin/Desktop/nightwatchadmin/android/app/.cxx/Debug/6w4150b5/x86/CMakeFiles/rebuild_cache.dir

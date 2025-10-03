@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fire Alert Shortcut -->
+    <shortcut
+        android:shortcutId="fire_alert"
+        android:enabled="true"
+        android:icon="@drawable/fire_alert"
+        android:shortcutShortLabel="@string/fire_alert_short"
+        android:shortcutLongLabel="@string/fire_alert_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="nightwatch://fire_alert" />
+    </shortcut>
+
+    <!-- Medical Emergency Shortcut -->
+    <shortcut
+        android:shortcutId="medical_emergency"
+        android:enabled="true"
+        android:icon="@drawable/medical_emergency"
+        android:shortcutShortLabel="@string/medical_emergency_short"
+        android:shortcutLongLabel="@string/medical_emergency_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="nightwatch://medical_emergency" />
+    </shortcut>
+
+    <!-- Suspicious Person Shortcut -->
+    <shortcut
+        android:shortcutId="suspicious_person"
+        android:enabled="true"
+        android:icon="@drawable/sus_person"
+        android:shortcutShortLabel="@string/suspicious_person_short"
+        android:shortcutLongLabel="@string/suspicious_person_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="nightwatch://suspicious_person" />
+    </shortcut>
+
+    <!-- Suspicious Vehicle Shortcut -->
+    <shortcut
+        android:shortcutId="suspicious_vehicle"
+        android:enabled="true"
+        android:icon="@drawable/sus_vehicle"
+        android:shortcutShortLabel="@string/suspicious_vehicle_short"
+        android:shortcutLongLabel="@string/suspicious_vehicle_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="nightwatch://suspicious_vehicle" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Night Watch Admin</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>nightwatchadmin</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.0.2</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.nightwatch.nightwatchadmin</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.175126251855-lemps7bdma7nk3t0nvrjgk4cth9krfk9</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>34</string>
+	<key>EnableBackgroundLocationUpdates</key>
+	<true/>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<string>NO</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Night Watch Admin app needs your location permission for accessing your location so the Night Watch Responders app's users can see your location that really you are going to patrol their property and also when they have an Emergency.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Night Watch Admin app needs your location permission for accessing your location so the Night Watch Responders app's users can see your location that really you are going to patrol their property and also when they have an Emergency.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Night Watch Admin app needs your location permission for accessing your location so the Night Watch Responders app's users can see your location that really you are going to patrol their property and also when they have an Emergency.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+    <string>The Night Watch Responders app needs photos permission for set profile image.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>The Night Watch Responders app needs photos permission for set profile image.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>The Night Watch Responders app needs microphone access for voice messaging so its will be easier for you for sending emergency.</string>
+    <key>NSContactsUsageDescription</key>
+    <string>The Night Watch Responders app would like to access your Contacts for chat room messaging</string>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>
